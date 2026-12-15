@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" role="img">
+<title>비춤 0.2 앱 아키텍처: app과 data가 domain에 의존하고, OpenAI는 Supabase Edge Function을 거쳐 호출</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3ecf8e"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f5a623"/></marker>
+</defs>
+<rect width="1200" height="690" fill="#222222"/>
+<rect x="24" y="24" width="868" height="600" rx="18" fill="#262626" stroke="#4a5260" stroke-width="1.5"/>
+<text x="48" y="62" font-size="24" fill="#fff" font-weight="700" text-anchor="start">Android 앱</text>
+<text x="868" y="61" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="end">MVVM · Clean Architecture</text>
+<rect x="46" y="90" width="236" height="340" rx="14" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="164" y="130" font-size="26" fill="#fff" font-weight="700" text-anchor="middle">:app</text>
+<text x="164" y="160" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">화면 · 백그라운드 작업</text>
+<rect x="58" y="184" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="164" y="222" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Compose 화면</text>
+<rect x="58" y="262" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="164" y="300" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">ViewModel</text>
+<rect x="58" y="340" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="164" y="378" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">WorkManager</text>
+<rect x="340" y="90" width="236" height="340" rx="14" fill="#1f3a2e" stroke="#3ecf8e" stroke-width="2"/>
+<text x="458" y="130" font-size="26" fill="#fff" font-weight="700" text-anchor="middle">:domain</text>
+<text x="458" y="160" font-size="22" fill="#3ecf8e" font-weight="400" text-anchor="middle">비즈니스 규칙</text>
+<rect x="352" y="184" width="212" height="62" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<text x="458" y="222" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">UseCase</text>
+<rect x="352" y="262" width="212" height="62" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<text x="458" y="300" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Repository 인터페이스</text>
+<rect x="352" y="340" width="212" height="62" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<text x="458" y="378" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Model</text>
+<rect x="634" y="90" width="236" height="340" rx="14" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="752" y="130" font-size="26" fill="#fff" font-weight="700" text-anchor="middle">:data</text>
+<text x="752" y="160" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">저장 · 통신</text>
+<rect x="646" y="184" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="752" y="222" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Repository 구현</text>
+<rect x="646" y="262" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="752" y="300" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Room · DataStore</text>
+<rect x="646" y="340" width="212" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="752" y="378" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Supabase · Retrofit</text>
+<path d="M282,262 H336" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<path d="M634,262 H580" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<path d="M164,430 V474 H752 V434" fill="none" stroke="#9aa4b2" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="458" y="502" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">Hilt로 구현체 연결</text>
+<rect x="46" y="530" width="824" height="70" rx="14" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="458" y="572" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">공통 모듈   :core  ·  :design-kit  ·  :compose-theme</text>
+<rect x="964" y="90" width="212" height="340" rx="14" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="1070" y="140" font-size="26" fill="#fff" font-weight="700" text-anchor="middle">Supabase</text>
+<rect x="976" y="184" width="188" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="222" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Auth</text>
+<rect x="976" y="262" width="188" height="62" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="300" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">PostgreSQL</text>
+<rect x="976" y="340" width="188" height="62" rx="10" fill="#244a39" stroke="#3ecf8e" stroke-width="1.5"/>
+<text x="1070" y="378" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Edge Function</text>
+<rect x="964" y="520" width="212" height="104" rx="14" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="1070" y="564" font-size="26" fill="#fff" font-weight="700" text-anchor="middle">OpenAI</text>
+<text x="1070" y="600" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">Responses API</text>
+<path d="M870,254 H960" fill="none" stroke="#9aa4b2" stroke-width="2" marker-end="url(#a)"/>
+<path d="M870,371 H972" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<text x="926" y="358" font-size="22" fill="#3ecf8e" font-weight="400" text-anchor="middle">JWT</text>
+<path d="M1000,402 V516" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<text x="1012" y="482" font-size="22" fill="#3ecf8e" font-weight="400" text-anchor="start">API 키로 호출</text>
+<text x="600" y="664" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">앱 안 화살표는 의존 방향, 앱 밖 화살표는 호출 방향</text>
+</svg>

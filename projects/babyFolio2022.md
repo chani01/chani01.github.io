@@ -90,21 +90,11 @@ Android 메인 개발자로 참여하여 Jetpack Compose를 도입하고
 ## 🖼 스크린샷
 
 <p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_1.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_2.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_3.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_4.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_5.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_6.jpg" width="13%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_7.jpg" width="13%">
-</p>
-
-<p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_8.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_9.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_10.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_11.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_12.jpg" width="15%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_1_blur.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_2_blur.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_4.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_7_blur.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2022/babyfolio_2022_9_blur.jpg" width="18%">
 </p>
 
 ---

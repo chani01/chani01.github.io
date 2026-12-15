@@ -38,7 +38,6 @@ Android Biometric API 기반 생체 인증을 구현하여
 | 인증 | Google · Kakao · Naver SNS 로그인 및 세션 관리 구현 |
 | 보안 | Android Biometric API 기반 생체 인증 기능 구현 |
 | AI 보안 | Supabase Edge Function 경유 호출로 앱에 OpenAI API 키를 두지 않고 JWT 검증 |
-| 프롬프트 운영 | Remote Config로 dev/prod 프롬프트를 앱 배포 없이 교체 |
 | 출시 | OpenAI 데이터 전송 고지 관련 App Store 반려(5.1.1 / 5.1.2) 해결 후 Play Store · App Store 출시 |
 | 개발 범위 | Android · Backend 단독 개발 |
 
@@ -56,7 +55,7 @@ Android Biometric API 기반 생체 인증을 구현하여
 `Supabase` `PostgreSQL` `Supabase Auth` `Supabase Storage` `Supabase Edge Functions`
 
 **AI**  
-`OpenAI Responses API` `Firebase Remote Config` `WorkManager`
+`OpenAI Responses API` `WorkManager`
 
 **Authentication**  
 `Google Login` `Kakao Login` `Naver Login`
@@ -66,6 +65,13 @@ Android Biometric API 기반 생체 인증을 구현하여
 
 **Design**  
 `Figma`
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="/images/bechoom_architecture_mobile.svg">
+    <img src="/images/bechoom_architecture.svg" alt="비춤 0.2 앱 아키텍처: app과 data 모듈이 domain에 의존하고, OpenAI는 Supabase Edge Function을 거쳐 호출" width="100%">
+  </picture>
+</p>
 
 ---
 
@@ -96,10 +102,17 @@ Android Biometric API 기반 생체 인증을 구현하여
 ### 4. AI 분석 운영 고도화
 
 - Supabase Edge Function을 거쳐 OpenAI를 호출하도록 설계해 **앱에 API 키를 두지 않고**, 사용자 JWT 검증으로 보호
-- 심리학 논문을 참고해 프롬프트를 설계하고, Remote Config로 dev/prod 프롬프트를 앱 배포 없이 교체
+- 심리학 논문을 참고해 프롬프트를 설계
 - OpenAI Responses API의 JSON 구조화 응답으로 감정 리포트 UI 구성
 - WorkManager 기반 백그라운드 분석, Room 저장 기반 재시도와 실패 히스토리 재요청, 입력 1,000자 제한
 - OpenAI 데이터 전송 고지 관련 App Store 반려(5.1.1 / 5.1.2) 대응 및 해결
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="/images/bechoom_ai_flow_mobile.svg">
+    <img src="/images/bechoom_ai_flow.svg" alt="비춤 0.2 AI 꿈 분석 호출 구조: Android 앱, Supabase Edge Function, OpenAI" width="100%">
+  </picture>
+</p>
 
 ---
 

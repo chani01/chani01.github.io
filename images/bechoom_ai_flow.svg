@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" role="img">
+<title>비춤 0.2 AI 꿈 분석 호출 구조: Android 앱이 JWT로 Supabase Edge Function을 부르고, Edge Function이 OpenAI를 호출</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3ecf8e"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f5a623"/></marker>
+</defs>
+<rect width="1200" height="460" fill="#222222"/>
+<rect x="20" y="24" width="310" height="360" rx="16" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<rect x="495" y="24" width="260" height="360" rx="16" fill="#1f3a2e" stroke="#3ecf8e" stroke-width="2"/>
+<rect x="920" y="24" width="260" height="360" rx="16" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="175" y="66" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">Android 앱</text>
+<text x="175" y="102" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">Jetpack Compose</text>
+<text x="175" y="132" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">Clean Architecture</text>
+<rect x="28" y="156" width="294" height="58" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="175.0" y="192.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">WorkManager 백그라운드 분석</text>
+<rect x="28" y="226" width="294" height="58" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="175.0" y="262.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">Room 저장 · 실패 시 재시도</text>
+<rect x="28" y="296" width="294" height="58" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="175.0" y="332.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">감정 리포트 UI</text>
+<text x="625" y="66" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">Supabase</text>
+<text x="625" y="102" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">Edge Function</text>
+<rect x="503" y="156" width="244" height="58" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="192.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">사용자 JWT 검증</text>
+<rect x="503" y="226" width="244" height="58" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="262.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">OpenAI API 키 보관</text>
+<text x="625" y="334" font-size="22" fill="#3ecf8e" font-weight="400" text-anchor="middle">앱에는 API 키가 없음</text>
+<text x="1050" y="66" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">OpenAI</text>
+<text x="1050" y="102" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">Responses API</text>
+<rect x="928" y="156" width="244" height="58" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="1050.0" y="192.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">꿈 분석</text>
+<rect x="928" y="226" width="244" height="58" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="1050.0" y="262.92" font-size="22" fill="#e6e6e6" font-weight="400" text-anchor="middle">JSON 구조화 응답</text>
+<path d="M330,185 H491" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<text x="411" y="170" font-size="22" fill="#3ecf8e" font-weight="400" text-anchor="middle">꿈 + JWT</text>
+<path d="M755,185 H916" fill="none" stroke="#9aa4b2" stroke-width="2" marker-end="url(#a)"/>
+<text x="836" y="170" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">API 키로 호출</text>
+<path d="M920,255 H759" fill="none" stroke="#9aa4b2" stroke-width="2" marker-end="url(#a)"/>
+<path d="M495,255 H334" fill="none" stroke="#9aa4b2" stroke-width="2" marker-end="url(#a)"/>
+<text x="413" y="290" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">분석 결과 JSON</text>
+<text x="600" y="434" font-size="22" fill="#9aa4b2" font-weight="400" text-anchor="middle">비춤 0.2 · AI 꿈 분석 호출 구조</text>
+</svg>

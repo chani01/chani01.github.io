@@ -80,31 +80,11 @@ Android 메인 개발자로 참여하여 구독·인앱결제 기반 수익화 �
 
 ## 🖼 스크린샷
 <p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_1.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_2.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_3.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_4.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_5.jpg" width="18%">
-</p>
-<p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_6.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_7.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_8.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_9.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_10.jpg" width="15%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_11.jpg" width="15%">
-</p>
-<p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_12.jpg" width="30%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_13.jpg" width="30%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_14.jpg" width="30%">
-</p>
-<p align="center">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_16.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_17.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_12.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_14.jpg" width="18%">
+  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_2_blur.jpg" width="18%">
   <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_18.jpg" width="18%">
   <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_19.jpg" width="18%">
-  <img src="https://github.com/chani01/portfolio_info/blob/main/images/babyFolio/2023/babyfolio_2023_15.jpg" width="18%">
 </p>
 
 ---
