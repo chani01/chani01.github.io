@@ -76,11 +76,18 @@ Datadog 기반 모니터링 환경을 구축하여
 
 - 아이 사진에서 인물을 분리해 이모티콘으로 만드는 개인화 이모티콘 생성 기능 개발
 - 초기 TensorFlow Lite 온디바이스 처리에서 인물 분리 품질 문제를 확인하고 원인 분석
-- 서버 사이드 처리로 전환해 품질을 확보했지만, 이미지 업로드·다운로드에 따른 네트워크 비용과 대기 시간 발생
-- 경량 세그멘테이션 모델(Huawei ML Kit)로 교체해 다시 온디바이스 처리로 전환, 품질을 유지하면서 **네트워크 비용과 대기 시간 감소**
+- 서버 사이드 처리로 전환해 품질을 확보하고 출시했지만, 이미지 업로드·다운로드에 따른 네트워크 비용과 대기 시간 발생
+- 운영 중 경량 세그멘테이션 모델(Huawei ML Kit)로 교체해 다시 온디바이스 처리로 전환, 품질을 유지하면서 **네트워크 비용과 대기 시간 감소**
 - 사용자가 등록한 이미지를 기반으로 콘텐츠를 생성할 수 있도록 Android 기능 및 UI 구현
 - 생성된 이모티콘의 저장·조회 및 사용자 화면 연동
 - 출시 후 1개월 내 **약 30만 건의 이모티콘 제작**
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="/images/ssukticon_segmentation_mobile.svg">
+    <img src="/images/ssukticon_segmentation.svg" alt="쑥티콘 인물 분리 처리 방식의 변화: 출시 전 TensorFlow Lite 온디바이스, 서버 처리로 출시, 운영 중 Huawei ML Kit 온디바이스로 전환" width="100%">
+  </picture>
+</p>
 
 ### 3. Android 앱 구조 개선
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 670" width="360" height="670" font-family="Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif" role="img">
+<title>쑥티콘 인물 분리 처리 방식의 변화: 출시 전 TensorFlow Lite 온디바이스, 서버 처리로 출시, 운영 중 Huawei ML Kit 온디바이스로 전환</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa4b2"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3ecf8e"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f5a623"/></marker>
+</defs>
+<rect width="360" height="670" fill="#222222"/>
+<rect x="8" y="8" width="344" height="140" rx="12" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="180" y="34" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">1차 · 출시 전</text>
+<text x="180" y="60" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">휴대폰에서 처리</text>
+<text x="180" y="85" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">TensorFlow Lite</text>
+<rect x="20" y="100" width="320" height="34" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<path d="M32.48,112.68 L41.12,121.32 M41.12,112.68 L32.48,121.32" stroke="#f5a623" stroke-width="3" stroke-linecap="round"/>
+<text x="51.2" y="122.76" font-size="16" fill="#e6e6e6" font-weight="400" text-anchor="start">인물 분리 품질 부족</text>
+<path d="M180,148 V180" fill="none" stroke="#9aa4b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="8" y="184" width="344" height="220" rx="12" fill="#2c2c2c" stroke="#5f6b7a" stroke-width="1.5"/>
+<text x="180" y="210" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">2차 · 출시</text>
+<text x="180" y="236" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">서버에서 처리</text>
+<text x="180" y="261" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">사진 업로드 후 결과 다운로드</text>
+<rect x="20" y="276" width="320" height="34" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<path d="M31.04,293.0 L35.36,297.032 L42.559999999999995,288.68" fill="none" stroke="#3ecf8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51.2" y="298.76" font-size="16" fill="#e6e6e6" font-weight="400" text-anchor="start">품질 확보</text>
+<rect x="20" y="316" width="320" height="34" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<path d="M32.48,328.68 L41.12,337.32 M41.12,328.68 L32.48,337.32" stroke="#f5a623" stroke-width="3" stroke-linecap="round"/>
+<text x="51.2" y="338.76" font-size="16" fill="#e6e6e6" font-weight="400" text-anchor="start">네트워크 비용·대기 발생</text>
+<rect x="20" y="356" width="320" height="34" rx="10" fill="#383838" stroke="none" stroke-width="1.5"/>
+<text x="180.0" y="378.76" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">출시 1개월 약 30만 건 제작</text>
+<path d="M180,404 V436" fill="none" stroke="#3ecf8e" stroke-width="2" marker-end="url(#g)"/>
+<rect x="8" y="440" width="344" height="180" rx="12" fill="#1f3a2e" stroke="#3ecf8e" stroke-width="2"/>
+<text x="180" y="466" font-size="16" fill="#3ecf8e" font-weight="400" text-anchor="middle">3차 · 운영 중 개선</text>
+<text x="180" y="492" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">휴대폰에서 처리</text>
+<text x="180" y="517" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">Huawei ML Kit</text>
+<rect x="20" y="532" width="320" height="34" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<path d="M31.04,549.0 L35.36,553.032 L42.559999999999995,544.68" fill="none" stroke="#3ecf8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51.2" y="554.76" font-size="16" fill="#e6e6e6" font-weight="400" text-anchor="start">품질 유지</text>
+<rect x="20" y="572" width="320" height="34" rx="10" fill="#244a39" stroke="none" stroke-width="1.5"/>
+<path d="M31.04,589.0 L35.36,593.032 L42.559999999999995,584.68" fill="none" stroke="#3ecf8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="51.2" y="594.76" font-size="16" fill="#e6e6e6" font-weight="400" text-anchor="start">네트워크 비용·대기 감소</text>
+<text x="180" y="652" font-size="16" fill="#9aa4b2" font-weight="400" text-anchor="middle">쑥티콘 인물 분리 처리 방식의 변화</text>
+</svg>
