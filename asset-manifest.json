@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.fc9bd76c.chunk.css",
-    "main.js": "/static/js/main.f3b9d583.chunk.js",
-    "main.js.map": "/static/js/main.f3b9d583.chunk.js.map",
+    "main.css": "/static/css/main.3408e452.chunk.css",
+    "main.js": "/static/js/main.3ee8f689.chunk.js",
+    "main.js.map": "/static/js/main.3ee8f689.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.cfff1050.js",
     "runtime-main.js.map": "/static/js/runtime-main.cfff1050.js.map",
     "static/css/2.19627560.chunk.css": "/static/css/2.19627560.chunk.css",
@@ -12,7 +12,7 @@
     "static/js/3.61624088.chunk.js.map": "/static/js/3.61624088.chunk.js.map",
     "index.html": "/index.html",
     "static/css/2.19627560.chunk.css.map": "/static/css/2.19627560.chunk.css.map",
-    "static/css/main.fc9bd76c.chunk.css.map": "/static/css/main.fc9bd76c.chunk.css.map",
+    "static/css/main.3408e452.chunk.css.map": "/static/css/main.3408e452.chunk.css.map",
     "static/js/2.fc309995.chunk.js.LICENSE.txt": "/static/js/2.fc309995.chunk.js.LICENSE.txt",
     "static/media/index.css": "/static/media/BestermindRegular.e58a1922.ttf",
     "static/media/achievement1.0bc701db.svg": "/static/media/achievement1.0bc701db.svg",
@@ -26,12 +26,12 @@
     "static/media/adobe-xd.a6dca99d.svg": "/static/media/adobe-xd.a6dca99d.svg",
     "static/media/adobeaudition.afa937d5.svg": "/static/media/adobeaudition.afa937d5.svg",
     "static/media/after-effects.3c076652.svg": "/static/media/after-effects.3c076652.svg",
-    "static/media/android.5f33fff4.svg": "/static/media/android.5f33fff4.svg",
+    "static/media/android.b30e453f.svg": "/static/media/android.b30e453f.svg",
     "static/media/android_compose.3686b9bc.svg": "/static/media/android_compose.3686b9bc.svg",
     "static/media/android_jetpack.f891763f.svg": "/static/media/android_jetpack.f891763f.svg",
     "static/media/angular.d4cb4fa5.svg": "/static/media/angular.d4cb4fa5.svg",
     "static/media/arcify.294413bc.svg": "/static/media/arcify.294413bc.svg",
-    "static/media/aws.0510b15a.svg": "/static/media/aws.0510b15a.svg",
+    "static/media/aws.544fedff.svg": "/static/media/aws.544fedff.svg",
     "static/media/azure.a4419965.svg": "/static/media/azure.a4419965.svg",
     "static/media/bechoom02.50b74e69.svg": "/static/media/bechoom02.50b74e69.svg",
     "static/media/bechoom03.6cab2790.svg": "/static/media/bechoom03.6cab2790.svg",
@@ -92,7 +92,7 @@
     "static/media/gcp.1b20e46e.svg": "/static/media/gcp.1b20e46e.svg",
     "static/media/gimp.7cff4c04.svg": "/static/media/gimp.7cff4c04.svg",
     "static/media/git.a0b8447e.svg": "/static/media/git.a0b8447e.svg",
-    "static/media/github.8ee249f7.svg": "/static/media/github.8ee249f7.svg",
+    "static/media/github.f079821c.svg": "/static/media/github.f079821c.svg",
     "static/media/go.cda9e1cf.svg": "/static/media/go.cda9e1cf.svg",
     "static/media/google_play.9a608a7c.svg": "/static/media/google_play.9a608a7c.svg",
     "static/media/graphql.be1dc316.svg": "/static/media/graphql.be1dc316.svg",
@@ -126,6 +126,7 @@
     "static/media/omi2.89566557.svg": "/static/media/omi2.89566557.svg",
     "static/media/omi3.49e6abf7.svg": "/static/media/omi3.49e6abf7.svg",
     "static/media/omi_exercise.c720b759.svg": "/static/media/omi_exercise.c720b759.svg",
+    "static/media/openai.2be1a12c.svg": "/static/media/openai.2be1a12c.svg",
     "static/media/opencv.0f128460.svg": "/static/media/opencv.0f128460.svg",
     "static/media/orangeTheme-boy.0ebb8c72.svg": "/static/media/orangeTheme-boy.0ebb8c72.svg",
     "static/media/orangeTheme-girl.d0ad58be.svg": "/static/media/orangeTheme-girl.d0ad58be.svg",
@@ -177,7 +178,7 @@
     "static/js/runtime-main.cfff1050.js",
     "static/css/2.19627560.chunk.css",
     "static/js/2.fc309995.chunk.js",
-    "static/css/main.fc9bd76c.chunk.css",
-    "static/js/main.f3b9d583.chunk.js"
+    "static/css/main.3408e452.chunk.css",
+    "static/js/main.3ee8f689.chunk.js"
   ]
 }

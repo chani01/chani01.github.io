@@ -16,11 +16,11 @@
 
 ## 📝 개요
 비춤 0.1의 Firebase 기반 데이터 구조를
-**Supabase(PostgreSQL) 기반 백엔드로 전환**한 프로젝트입니다.
+Supabase(PostgreSQL) 기반 백엔드로 전환한 프로젝트입니다.
 
 Android 앱 개발뿐만 아니라 Supabase 프로젝트 구성,
 DB 스키마 설계, Auth 및 Storage 설정 등
-**백엔드 환경 설계와 구축을 직접 담당**했습니다.
+백엔드 환경 설계와 구축을 직접 담당했습니다.
 
 또한 Google·Kakao·Naver SNS 로그인과
 Android Biometric API 기반 생체 인증을 구현하여
@@ -33,14 +33,14 @@ Android Biometric API 기반 생체 인증을 구현하여
 
 | 구분 | 성과 |
 |------|------|
-| Backend | Firebase에서 **Supabase(PostgreSQL) 기반 백엔드로 전환** |
-| DB 설계 | 서비스 데이터 구조에 맞는 **PostgreSQL DB 스키마 직접 설계** |
-| 인증 | **Google · Kakao · Naver SNS 로그인** 및 세션 관리 구현 |
-| 보안 | Android **Biometric API 기반 생체 인증 기능 구현** |
-| AI 보안 | Supabase Edge Function 경유 호출로 **앱에 OpenAI API 키를 두지 않고 JWT 검증** |
-| 프롬프트 운영 | Remote Config로 **dev/prod 프롬프트를 앱 배포 없이 교체** |
-| 출시 | OpenAI 데이터 전송 고지 관련 **App Store 반려(5.1.1 / 5.1.2) 해결 후 Play Store · App Store 출시** |
-| 개발 범위 | **Android · Backend 단독 개발** |
+| Backend | Firebase에서 Supabase(PostgreSQL) 기반 백엔드로 전환 |
+| DB 설계 | 서비스 데이터 구조에 맞는 PostgreSQL DB 스키마 직접 설계 |
+| 인증 | Google · Kakao · Naver SNS 로그인 및 세션 관리 구현 |
+| 보안 | Android Biometric API 기반 생체 인증 기능 구현 |
+| AI 보안 | Supabase Edge Function 경유 호출로 앱에 OpenAI API 키를 두지 않고 JWT 검증 |
+| 프롬프트 운영 | Remote Config로 dev/prod 프롬프트를 앱 배포 없이 교체 |
+| 출시 | OpenAI 데이터 전송 고지 관련 App Store 반려(5.1.1 / 5.1.2) 해결 후 Play Store · App Store 출시 |
+| 개발 범위 | Android · Backend 단독 개발 |
 
 ---
 
@@ -73,33 +73,33 @@ Android Biometric API 기반 생체 인증을 구현하여
 
 ### 1. Firebase → Supabase 백엔드 마이그레이션
 
-- 기존 Cloud Firestore 기반 데이터 구조를 **Supabase(PostgreSQL) 기반으로 전환**
+- 기존 Cloud Firestore 기반 데이터 구조를 Supabase(PostgreSQL) 기반으로 전환
 - 서비스 요구사항을 기반으로 **PostgreSQL DB 스키마 직접 설계**
-- Supabase 프로젝트 생성부터 **Database · Auth · Storage 환경 구성**
-- Android 앱의 기존 Firebase 데이터 처리 로직을 **Supabase 기반으로 전환**
-- Supabase와 Android 앱 간 **데이터 저장·조회·수정 로직 구현**
+- Supabase 프로젝트 생성부터 Database · Auth · Storage 환경 구성
+- Android 앱의 기존 Firebase 데이터 처리 로직을 Supabase 기반으로 전환
+- Supabase와 Android 앱 간 데이터 저장·조회·수정 로직 구현
 
 ### 2. SNS 로그인 및 인증 시스템 개발
 
 - **Google · Kakao · Naver SNS 로그인 기능 연동**
-- Supabase Auth를 기반으로 SNS 인증 결과를 **서비스 사용자 인증 체계와 연동**
-- 로그인 상태 유지를 위한 **인증 토큰 및 세션 관리 로직 구현**
-- 인증 상태에 따른 **Android 화면 및 사용자 흐름 처리**
+- Supabase Auth를 기반으로 SNS 인증 결과를 서비스 사용자 인증 체계와 연동
+- 로그인 상태 유지를 위한 인증 토큰 및 세션 관리 로직 구현
+- 인증 상태에 따른 Android 화면 및 사용자 흐름 처리
 
 ### 3. 생체 인식 인증 기능 개발
 
 - Android **Biometric API를 활용한 지문·얼굴 인식 기능 구현**
-- 로그인된 사용자가 생체 인식을 통해 앱에 접근할 수 있는 **간편 인증 기능 개발**
-- 생체 인증 성공·실패 및 사용 가능 여부에 따른 **인증 상태 처리**
-- 꿈 기록 등 사용자 데이터 접근 전 **추가 인증 절차 구현**
+- 로그인된 사용자가 생체 인식을 통해 앱에 접근할 수 있는 간편 인증 기능 개발
+- 생체 인증 성공·실패 및 사용 가능 여부에 따른 인증 상태 처리
+- 꿈 기록 등 사용자 데이터 접근 전 추가 인증 절차 구현
 
 ### 4. AI 분석 운영 고도화
 
-- **Supabase Edge Function**을 거쳐 OpenAI를 호출하도록 설계해 앱에 API 키를 두지 않고, 사용자 JWT 검증으로 보호
-- 심리학 논문을 참고해 프롬프트를 설계하고, **Remote Config로 dev/prod 프롬프트를 앱 배포 없이 교체**
-- OpenAI Responses API의 **JSON 구조화 응답**으로 감정 리포트 UI 구성
-- **WorkManager 기반 백그라운드 분석**, Room 저장 기반 재시도와 실패 히스토리 재요청, 입력 1,000자 제한
-- OpenAI 데이터 전송 고지 관련 **App Store 반려(5.1.1 / 5.1.2) 대응 및 해결**
+- Supabase Edge Function을 거쳐 OpenAI를 호출하도록 설계해 **앱에 API 키를 두지 않고**, 사용자 JWT 검증으로 보호
+- 심리학 논문을 참고해 프롬프트를 설계하고, Remote Config로 dev/prod 프롬프트를 앱 배포 없이 교체
+- OpenAI Responses API의 JSON 구조화 응답으로 감정 리포트 UI 구성
+- WorkManager 기반 백그라운드 분석, Room 저장 기반 재시도와 실패 히스토리 재요청, 입력 1,000자 제한
+- OpenAI 데이터 전송 고지 관련 App Store 반려(5.1.1 / 5.1.2) 대응 및 해결
 
 ---
 
@@ -112,10 +112,4 @@ Android Biometric API 기반 생체 인증을 구현하여
 ---
 
 ## 📊 역할
-- **Android · Backend 단독 개발**
-- MVVM · Clean Architecture 기반 **Android 앱 개발**
-- Firebase → Supabase **백엔드 마이그레이션**
-- PostgreSQL **DB 스키마 설계 및 Supabase 백엔드 환경 구축**
-- Supabase Auth 기반 **SNS 인증 및 세션 관리 구현**
-- Android Biometric API 기반 **생체 인증 기능 개발**
-- 인증 및 백엔드 전환 관련 **기능 정의·설계 참여**
+- Android · Backend 단독 개발 | 기여도 100%
