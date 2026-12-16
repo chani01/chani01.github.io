@@ -36,7 +36,7 @@ Android 메인 개발자로 참여하여 Jetpack Compose를 도입하고
 
 | 구분 | 성과 |
 |------|------|
-| UI 기술 전환 | 기존 View 기반 화면에 Jetpack Compose 도입 및 홈 화면 개편 |
+| UI 기술 전환 | 기존 XML 기반 화면에 Jetpack Compose 도입 및 홈 화면 개편 |
 | 서비스 규모 | 퇴사 시점 기준 일일 약 20만 건의 미디어 업로드가 발생하는 서비스 개발·운영 |
 | 미디어 기능 | 검색·영상 업로드·중복 업로드 확인 기능 개발 및 개선 |
 | 서비스 확장 | 인앱 커뮤니케이션 쑥톡 및 굿즈 커머스 기능 개발 |
@@ -62,10 +62,10 @@ Android 메인 개발자로 참여하여 Jetpack Compose를 도입하고
 ## 🚀 주요 기여
 
 ### 1. Jetpack Compose 도입 및 홈 화면 개편
-- 기존 View 기반 Android 프로젝트에 Jetpack Compose 도입
+- 기존 XML 기반 Android 프로젝트에 Jetpack Compose 도입
 - Compose를 활용하여 **홈 화면 1·2차 개편 개발**
 - 신규 UI를 재사용 가능한 Compose 컴포넌트로 구성
-- 기존 View 기반 화면과 Compose 화면을 함께 운영하며 점진적인 UI 전환 진행
+- 기존 XML 기반 화면과 Compose 화면을 함께 운영하며 점진적인 UI 전환 진행
 
 ### 2. 미디어 검색 및 업로드 기능 개선
 - 누적된 사진·영상 콘텐츠를 찾을 수 있도록 키워드 기반 검색 기능 개발

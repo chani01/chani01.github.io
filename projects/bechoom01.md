@@ -71,5 +71,5 @@ Android 앱 전반을 개발했습니다.
 ---
 
 ## 📊 역할
-- Android 개발 · Backend 설계 | 기여도 100%
+- Android 개발 · Firebase 백엔드 구성 | 기여도 100%
 

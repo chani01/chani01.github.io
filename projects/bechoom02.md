@@ -1,6 +1,6 @@
 # 🌙 비춤 0.2 (Bechoom 0.2)
 > **인증 체계 강화 및 백엔드 인프라 전환을 통한 서비스 고도화**<br>
-> Firebase → Supabase 마이그레이션 · SNS 로그인 · 생체 인식 인증 · AI 분석 운영 고도화 · Play Store · App Store 출시 · Android · Backend 단독 개발
+> Firebase → Supabase 마이그레이션 · SNS 로그인 · 생체 인식 인증 · AI 분석 운영 고도화 · Play Store · App Store 출시 · Android 단독 개발 · Supabase 백엔드 구성
 
 ---
 
@@ -20,7 +20,7 @@ Supabase(PostgreSQL) 기반 백엔드로 전환한 프로젝트입니다.
 
 Android 앱 개발뿐만 아니라 Supabase 프로젝트 구성,
 DB 스키마 설계, Auth 및 Storage 설정 등
-백엔드 환경 설계와 구축을 직접 담당했습니다.
+Supabase 백엔드 환경을 직접 구성했습니다.
 
 또한 Google·Kakao·Naver SNS 로그인과
 Android Biometric API 기반 생체 인증을 구현하여
@@ -39,14 +39,14 @@ Android Biometric API 기반 생체 인증을 구현하여
 | 보안 | Android Biometric API 기반 생체 인증 기능 구현 |
 | AI 보안 | Supabase Edge Function 경유 호출로 앱에 OpenAI API 키를 두지 않고 JWT 검증 |
 | 출시 | OpenAI 데이터 전송 고지 관련 App Store 반려(5.1.1 / 5.1.2) 해결 후 Play Store · App Store 출시 |
-| 개발 범위 | Android · Backend 단독 개발 |
+| 개발 범위 | Android 단독 개발 · Supabase 백엔드 구성 |
 
 ---
 
 ## 🛠 기술 스택
 
 **Android**  
-`Kotlin` `Jetpack Compose` `Room` `Biometric API`
+`Kotlin` `Jetpack Compose` `Room` `Hilt` `Biometric API`
 
 **Architecture**  
 `MVVM` `Clean Architecture`
@@ -125,4 +125,4 @@ Android Biometric API 기반 생체 인증을 구현하여
 ---
 
 ## 📊 역할
-- Android · Backend 단독 개발 | 기여도 100%
+- Android 단독 개발 · Supabase 백엔드 구성 | 기여도 100%
